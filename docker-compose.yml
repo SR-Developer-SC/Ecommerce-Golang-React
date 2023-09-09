@@ -41,6 +41,10 @@ services:
     environment:
       DBSOURCE: 'mongodb://mongo:27017'
       SERVERADDRESS: ':8080'
+      PAYPAL_CLIENT_ID: '***REMOVED***'
+      PAYPAL_CLIENT_SECRET: 'EJoMKt4_6ANrGs95-GgjYPbxab5ILASeWBLWCdHaNFarqmlbwuTlBvugym_HAwSyGLxatSxGRmzjYcwM'
+      STRIPE_PUBLIC_KEY: '***REMOVED***'
+      STRIPE_SECRET_KEY: '***REMOVED***'
 
   mongo:
     image: 'mongo:4.2.24-bionic'
