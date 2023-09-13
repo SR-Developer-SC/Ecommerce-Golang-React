@@ -44,6 +44,9 @@ services:
       PAYPAL_CLIENT_ID: '***REMOVED***'
       STRIPE_PUBLIC_KEY: '***REMOVED***'
       STRIPE_SECRET_KEY: '***REMOVED***'
+      CLOUDINARY_NAME: '***REMOVED***'
+      CLOUDINARY_KEY: '***REMOVED***'
+      CLOUDINARY_SECRET: '***REMOVED***'
 
   mongo:
     image: 'mongo:4.2.24-bionic'
