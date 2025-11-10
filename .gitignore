@@ -28,3 +28,8 @@ backend/db/db-data
 build
 backendApp
 backend/backendApp
+
+# Environment files
+.env
+*.env
+backend/.env
